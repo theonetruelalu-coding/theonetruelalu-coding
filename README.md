@@ -9,6 +9,7 @@ I'm a first-year cybersecurity student at Teesside University London, learning P
 
 ## Portfolio
 - Small learning projects I have permission to share
+- [cs-year1-portfolio](https://github.com/theonetruelalu-coding/cs-year1-portfolio)
 
 ## Next steps
 - Build confidence with Python
